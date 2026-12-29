@@ -1,0 +1,181 @@
+STUPIDFY 8.2.0 · paquete de aplicación instalable (PWA)
+==========================================================
+
+NOVEDADES DE LA 8.2
+-------------------
+· Las búsquedas de YouTube se guardan: repetirlas no gasta cuota. Bajo los resultados verás cuántas
+  te quedan hoy. YouTube solo permite conservar sus datos 30 días: pasado ese plazo la app renueva
+  títulos y carátulas sin gastar búsquedas.
+· «Seguir lista»: las canciones nuevas se añaden solas al abrir la app.
+· Las listas con ♥ están en Biblioteca → Listas y en Inicio, con botón para reproducirlas.
+· Probado solo con una simulación de YouTube, no con YouTube real ni en un iPhone real.
+
+NOVEDADES DE LA 8.1
+-------------------
+· El buscador muestra listas y álbumes de YouTube (pulsa Intro). Toca una para verla, reproducirla o
+  «Importar como lista». Ya no hace falta pegar el enlace.
+· Cada búsqueda con listas gasta 2 de las 100 diarias de tu clave. Se apaga en
+  Ajustes → YouTube → Buscar también listas y álbumes.
+· En los álbumes de Apple Music: botón «Buscar entero en YouTube».
+· Puede que algún álbum de YouTube Music no salga en la búsqueda: en ese caso pega su enlace.
+· Probado solo con una simulación de YouTube, no con YouTube real ni en un iPhone real.
+
+NOVEDADES DE LA 8.0
+-------------------
+· La sección «Podcasts» es ahora la Podcasteca completa, dentro de Stupidfy: Inicio, Buscar, Biblioteca, Favoritos,
+  sus ajustes, cola, listas, marcadores, capítulos, transcripciones, temporizador y modo coche.
+· Un solo sonido y un solo mini reproductor: al poner un podcast se calla la música, y al revés.
+· El Inicio de Stupidfy, la radio de esta hora, el modo trayecto, las estadísticas y la copia de seguridad
+  siguen contando con tus podcasts.
+· Tus suscripciones, favoritos y el minuto de cada episodio se traspasan solos al abrir la 8.0.
+
+CÓMO ACTUALIZAR (sin perder nada)
+---------------------------------
+1. Antes, en tu Stupidfy actual: Ajustes → Exportar copia (JSON), y guarda el archivo en Archivos.
+2. Sube los archivos de este paquete a la MISMA dirección, sustituyendo los anteriores.
+3. Abre la app desde el icono de siempre y acepta «Actualizar». No borres el icono ni los datos de Safari.
+
+SI USABAS LA PODCASTECA POR SEPARADO
+------------------------------------
+Sus datos no pasan solos. En la Podcasteca: Ajustes → Guardar copia. En Stupidfy: Podcasts → engranaje →
+Restaurar, y elige ese archivo. Se combina con lo que ya tengas.
+
+worker.js es el mismo proxy opcional de la Podcasteca (Cloudflare Worker). Si ya lo tienes montado, no cambies
+nada; solo pon su dirección en los ajustes de podcasts.
+
+SIN PROBAR EN UN IPHONE REAL
+----------------------------
+Todo se ha probado en un navegador simulado. En el iPhone conviene comprobar: que el sonido siga con la pantalla
+bloqueada, el paso de música a podcast (y al revés) y las descargas.
+
+
+NOVEDADES DE LA 7.0.0 (el tocadiscos)
+  1. El disco es el mando: en la pantalla completa la portada es ahora un vinilo.
+       · Gíralo con el dedo para avanzar o retroceder (una vuelta = 30 segundos).
+       · Toca un surco para saltar a ese punto; aparece «Volver» por si fue sin querer.
+       · En los podcasts con capítulos, cada capítulo es un surco y al tocarlo vas a su principio.
+       · Toca el centro para reproducir o pausar. La aguja marca por dónde vas.
+     ¿Prefieres la portada de siempre? Botón redondo debajo del disco, a la izquierda, o
+     Ajustes → Reproducción → Disco como mando. En modo disco, deslizar sobre él ya no cambia de canción:
+     usa los botones o desliza el mini reproductor. Los demás controles siguen igual.
+  2. La cubeta (Inicio → Abrir la cubeta, o Biblioteca → Cubeta): tus discos, listas y podcasts como fundas.
+     Pásalas con el dedo y toca la de delante para sacar el disco y que suene.
+  3. Cara A y cara B en el modo trayecto: la cara A lleva lo hablado y la cara B la música. Si el trayecto
+     es solo de episodios, la cara B lleva tres canciones de propina por si hay atasco.
+  4. La radio de esta hora (Inicio): un botón que pone lo que sueles escuchar a esa hora. Se calcula en el
+     teléfono con tu historial. Si aún no tiene datos de esa hora, lo dice y pone tus favoritas.
+  · El texto de importar listas ya habla de la cuota actual de YouTube (100 búsquedas al día).
+
+  LÍMITES: no hay vibración (el iPhone no la permite a una app web) ni sonido de scratch. Se ha probado en
+  un navegador Chromium automatizado, con gestos táctiles, audio, podcasts y YouTube simulados. NO en un
+  iPhone real ni en Safari: el giro del disco y la cubeta son lo primero que conviene probar.
+  Tus datos se conservan: la actualización desde la 6.1.0 se probó y no cambia nada de la biblioteca.
+
+NOVEDADES DE LA 6.1.0 (cinco mejoras de funcionamiento)
+  1. Siguiente canción preparada: antes de que acabe la actual se deja listo el audio de la siguiente (archivos locales y
+     descargas). Busca reducir cortes con la pantalla bloqueada. Las canciones en streaming siguen dependiendo de la red.
+     No tiene interruptor. COMPRUÉBALO EN TU IPHONE: aquí no se puede reproducir ese comportamiento.
+  2. Música sin fin (activada de serie): al llegar al final de la cola añade canciones parecidas de tu biblioteca (mismo
+     artista o género); sin conexión, solo las que están en el dispositivo. No encadena podcasts ni vistas previas de 30 s.
+     Se apaga en la cola o en Ajustes → Reproducción.
+  3. Descarga automática de podcasts (apagada de serie): Ajustes → Podcasts → Descarga automática, o en la ficha de cada
+     programa. Guarda el último, los 3 o los 5 últimos. Solo con la app abierta, solo si el servidor del podcast lo permite
+     y gasta datos móviles si no estás en wifi. Borra lo que él bajó al escucharlo; lo que descargas tú no se toca.
+  4. Modo trayecto (Inicio y modo coche): 15, 30, 45, 60 minutos u otro tiempo. Monta una cola con el episodio a medias,
+     los nuevos que quepan y música para completar. La duración es aproximada.
+  5. Retroceso inteligente (activado de serie): al volver a un podcast retrocede 5 s (pausa de 30 s a 5 min), 10 s (hasta
+     1 h) o 20 s (más). Se apaga en Ajustes → Reproducción.
+  · El modo coche, sin nada sonando, ya no se monta sobre el reloj en pantallas pequeñas.
+  · Probado en un navegador Chromium automatizado con audio y podcasts simulados. No en un iPhone real ni en Safari.
+  · Tus datos se conservan: la actualización desde la 6.0.0 se probó y no cambia nada de la biblioteca.
+
+PARA VER EL ICONO Y LA PANTALLA DE ARRANQUE NUEVOS (léelo antes de borrar nada)
+  El diseño se actualiza solo al publicar esta versión, sin tocar tus datos.
+  El icono y la pantalla de arranque no: el iPhone guarda los del día en que añadiste el acceso directo.
+  Borrar ese acceso directo PUEDE BORRAR LOS DATOS de la app. Si quieres el icono nuevo, hazlo en este orden:
+    1. En la app que ya tienes: Ajustes → Exportar copia.
+    2. En Safari, abre tu dirección y añade a la pantalla de inicio (sin borrar todavía el acceso viejo).
+    3. En la app nueva: Ajustes → Importar copia. Los audios locales y las descargas NO van en la copia: vuelve a añadirlos.
+    4. Comprueba que está todo y solo entonces borra el acceso viejo.
+
+NOVEDADES DE LA 6.0.0 (rediseño)
+  · Icono nuevo: una «S» de tres surcos sobre azul tinta, y pantalla de arranque a juego (iPhone y iPad, en vertical).
+    Variantes clara y pizarra en icons/alternativos (para usar una, cámbiale el nombre a apple-touch-icon.png y ponla en la raíz y en icons/).
+  · Inicio: marca, saludo grande y la portada saliendo de su funda con el disco, que gira mientras suena.
+  · Reproductor a pantalla completa oscuro, teñido por la portada; en horizontal, portada a un lado y controles al otro.
+  · Barra inferior y mini reproductor flotantes (en horizontal, uno junto a otro); título compacto al desplazarse.
+  · Listas, podcasts, estadísticas, ajustes y pantallas vacías redibujados. Nueva letra (DM Sans, licencia OFL) incluida
+    en la app: ya no se pide nada a Google Fonts.
+  · No cambia ninguna función ni el formato de tus datos.
+  · No se ha probado en un iPhone real ni en Safari: se comprobó en un navegador Chromium automatizado.
+
+QUÉ CONTIENE
+  index.html            la app (STUPIDFY completo)
+  apple-touch-icon.png  el icono que usa el iPhone para el acceso directo (debe estar junto al index.html)
+  manifest.webmanifest  nombre, colores y iconos de la aplicación
+  sw.js                 hace que arranque sin conexión y avisa de versiones nuevas
+  icons/                iconos (pantalla de inicio, 192, 512, adaptable y favicon), pantallas de arranque y variantes del icono
+  OFL.txt               licencia de la tipografía DM Sans
+  _headers              ajustes para Netlify (no hay que tocarlo)
+  .nojekyll             evita que GitHub Pages procese los archivos
+
+NOVEDADES DE LA 5.6.0
+  · Descargas sin conexión: música y episodios de podcast se guardan en el dispositivo (Biblioteca → Descargas, o ⋯ → Descargar). Suenan sin red.
+    Límites: lo que descargues depende de que el servidor del archivo permita la descarga desde una web (muchos alojamientos de podcast no lo permiten);
+    el iPhone puede pausar descargas largas en segundo plano y borrar datos de webs si le falta espacio; las descargas NO van en las copias de seguridad.
+  · Servidor propio de audio de YouTube (opcional): script Python con yt-dlp (carpeta «servidor», se entrega aparte). Sin anuncios, con pantalla bloqueada, con
+    avance y permite descargar canciones de YouTube. Ajustes → YouTube → Mi servidor de audio (dirección https + clave, con prueba de 5 pasos). Necesita HTTPS
+    (Cloudflare Tunnel o Tailscale). YouTube suele bloquear yt-dlp en servidores de internet; mejor en un ordenador de casa. Uso personal.
+  · Compartir listas por enlace o código (Biblioteca → ⋯ → Compartir como enlace…): YouTube y Audius viajan con la lista; las canciones locales no.
+    Si el enlace se abre en Safari y tienes la app instalada, son almacenes distintos: pega el enlace en Importar.
+  · Recordatorio de copia de seguridad en Inicio (Ajustes → Recordarme hacer copia).
+  · Podcasts: capítulos (JSON del RSS, Podlove o marcas de tiempo en las notas) con lista para saltar y el capítulo actual en pantalla completa;
+    saltar introducción y final por programa (ya existente) se mantiene.
+  · Pantalla completa con el color de la portada (Ajustes → Controles con el color de la portada); 10 colores de acento y fondo negro puro (OLED).
+  · Gestos: desliza el mini reproductor o la portada a izquierda/derecha para cambiar de canción; arrastra hacia abajo para cerrar la pantalla completa.
+  · iPad: barra lateral también en vertical (desde 744 px), reproductor más grande y, en horizontal, dos columnas con la cola.
+  · Accesibilidad: tamaño de texto (Automático = el del iPhone, o Normal/Grande/Muy grande/Enorme), más contraste (también con «Aumentar contraste» del sistema),
+    zonas táctiles de 44 px, títulos de página, foco en hojas y diálogos, contraste AA comprobado en tema claro, oscuro y negro puro.
+  · No se ha podido probar en un iPhone real ni contra YouTube real: todo se comprobó con navegador automatizado y servidores simulados.
+
+NOVEDADES DE LA 5.5.0
+  · YouTube: solo audio e imagen. STUPIDFY usa el reproductor OFICIAL de YouTube, pero mantiene el vídeo fuera de la pantalla: oyes la pista y ves la portada,
+    el artista y los controles de STUPIDFY, sin la entrada de vídeo. (YouTube no ofrece un modo solo-audio: el vídeo se carga, pero no se muestra.)
+  · Anuncios: con el reproductor oficial no se pueden quitar. Si YouTube pone uno, la ventana aparece sola para que lo veas y lo saltes, y se oculta al terminar.
+    También puedes mostrarla tú desde el menú de la canción («Ver el vídeo de YouTube») o apagar el ajuste.
+  · Los servidores de audio de terceros (5.4.0) siguen existiendo pero APAGADOS: Ajustes → YouTube → «Avanzado: audio por servidores de terceros».
+  · Ajustes → YouTube → «Ocultar el vídeo: solo audio e imagen» (activado). Si lo apagas, vuelve la ventana de vídeo de siempre.
+  · Icono: ahora el iPhone lo busca también en la raíz (apple-touch-icon.png junto al index.html) y en Ajustes → Aplicación hay «Comprobar el icono de la pantalla
+    de inicio», que te dice si tu web lo tiene. Si te sale una letra «S», casi siempre es que subiste solo el HTML: sube TODO el contenido del zip.
+ 
+PUBLICARLO (hace falta una dirección https; es gratis)
+  Netlify:  entra en app.netlify.com/drop y arrastra ESTA CARPETA (o el zip) completa.
+            Si ya tenías el sitio, ábrelo → Deploys → arrastra la carpeta encima: la dirección no cambia.
+  GitHub Pages:  sube TODOS los archivos de la carpeta al repositorio (también la carpeta icons y los archivos que empiezan por punto),
+            Settings → Pages → rama main, carpeta / (root).
+  Importante: sube la carpeta entera. Con solo index.html la app funciona, pero no se instala ni va sin conexión.
+
+INSTALARLA EN EL IPHONE
+  1. Abre la dirección https en Safari.
+  2. Compartir (cuadrado con flecha) → Añadir a pantalla de inicio → Añadir.
+  3. Abre Stupidfy desde el icono nuevo: se abre a pantalla completa, sin barra de Safari.
+  Android (Chrome): menú ⋮ → Instalar aplicación.   Ordenador (Chrome/Edge): icono de instalar en la barra de direcciones.
+
+TUS DATOS AL PASAR A LA APP INSTALADA (iPhone)
+  La app instalada guarda su biblioteca aparte de Safari. Antes de instalar:
+  en Safari ve a Ajustes → Exportar copia, y en la app instalada Ajustes → Importar copia.
+  (Los audios locales no viajan en la copia: vuelve a añadir los mismos archivos desde la app y se reenlazan solos.)
+
+ACTUALIZAR A UNA VERSIÓN NUEVA
+  Sustituye TODOS los archivos por los del paquete nuevo y publícalo igual que la primera vez.
+  La app instalada lo detecta sola (al abrirla y cada 30 min en uso) y muestra «Hay una versión nueva · Actualizar».
+  También en Ajustes → Aplicación → Buscar actualización.
+
+QUÉ GUARDA SIN CONEXIÓN
+  Solo la propia app (la tipografía va dentro). La música en streaming y los podcasts necesitan internet;
+  lo que importes a la biblioteca (audio local) se guarda en el dispositivo como hasta ahora.
+
+SI ALGO FALLA
+  · «Instalar» no aparece: comprueba que la dirección empieza por https y que subiste la carpeta completa.
+  · Sigue viéndose la versión antigua: cierra la app del todo (desliza hacia arriba) y vuelve a abrirla, o Ajustes → Buscar actualización.
+  · Versión del paquete: 8.2.0-d638632d
